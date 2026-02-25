@@ -18,4 +18,4 @@ Or use `marimo edit` to tweak the notebooks interactively.
 
 ## Credits
 
-Original bread machine breakeven calculator created by [Vincent Warmerdam](https://github.com/koaning).
+Original bread machine breakeven calculator created by [Vincent Warmerdam](https://github.com/koaning/notebooks/blob/main/bread-machine-breakeven.py).
